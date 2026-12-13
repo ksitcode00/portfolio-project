@@ -151,9 +151,9 @@ Selected aggregate estimates from the final manuscript. [Phase comparisons, anal
 
 `Take-Home Interview` · `Python` · `pandas` · `Clustered Regression` · `Interactive Dashboard` · `Decision Support`
 
-[Live Dashboard](https://ksitcode00.github.io/elementary-school-progress-analysis/) · [Project Overview](https://github.com/ksitcode00/elementary-school-progress-analysis) · [Analysis Notebook](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.ipynb) · [Notebook PDF](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.pdf) · [PowerPoint Briefing](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/briefing/KaWaiSit_Level_Director_Briefing.pptx) · [Methodology](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/docs/methodology.md)
+[Live Dashboard](https://ksitcode00.github.io/elementary-school-progress-analysis/) · [Step-by-Step Case Study](https://github.com/ksitcode00/elementary-school-progress-analysis#step-by-step-walkthrough) · [Analysis Notebook](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.ipynb) · [Notebook PDF](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.pdf) · [PowerPoint Briefing](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/briefing/KaWaiSit_Level_Director_Briefing.pptx) · [Methodology](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/docs/methodology.md)
 
-[![2025–26 fall-to-spring results: 90.5% in reading and 93.0% in math gained points among students below Benchmark at both tests](assets/elementary-school-progress-overview.png)](https://github.com/ksitcode00/elementary-school-progress-analysis#key-findings)
+[![2025–26 fall-to-spring results: 90.5% in reading and 93.0% in math gained points among students below Benchmark at both tests](assets/elementary-school-progress-overview.png)](https://github.com/ksitcode00/elementary-school-progress-analysis#step-by-step-walkthrough)
 
 ## Selected Research & Publications
 
