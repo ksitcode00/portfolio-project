@@ -10,7 +10,7 @@
 
 M.S. Biostatistics, UC San Diego &nbsp;|&nbsp; B.S. Statistics, UC Davis
 
-[LinkedIn](https://www.linkedin.com/in/ka-wai-sit-723267212/) · [Resume](assets/KaWaiSit_Analytics_Resume_Public.pdf) · [Featured Projects](#featured-analytics-projects) · [Email](mailto:kawaisit14@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ka-wai-sit-723267212/) · [Resume](assets/KaWaiSit_Analytics_Resume_Public.pdf) · [Featured Projects](#featured-analytics-projects) · [Education Analytics](https://github.com/ksitcode00/elementary-school-progress-analysis) · [Email](mailto:kawaisit14@gmail.com)
 
 **Question → Clean & Validate → Analyze → Model → Visualize → Recommend**
 
@@ -131,6 +131,26 @@ Selected aggregate estimates from the final manuscript. [Phase comparisons, anal
 [Live App](https://ksitcode00.github.io/sf-transit-pulse-site/?lang=en) · [Project Overview](https://github.com/ksitcode00/sf-transit-pulse-site) · [Recommendation Method](https://github.com/ksitcode00/sf-transit-pulse-site#how-recommendations-are-calculated) · [Serverless Architecture](https://github.com/ksitcode00/sf-transit-pulse-site#serverless-architecture) · [Tests](https://github.com/ksitcode00/sf-transit-pulse-site#tests)
 
 ![SF Transit Pulse live Muni decision-support application](assets/sf-transit-pulse.png)
+
+---
+
+### 06 — [Elementary School Progress & Attendance](https://github.com/ksitcode00/elementary-school-progress-analysis)
+
+**Context:** Education analytics case study using synthetic student information system data from four elementary schools.
+
+**Research question:** Where did K–5 students make progress, and which learning and attendance needs should a new school director discuss with principals?
+
+**Finding:** Among students below Benchmark at both tests in 2025–26, **90.5% in reading** and **93.0% in math** gained score points. **618 students** were below Benchmark at both tests in at least one subject.
+
+**Recommendation:** Verify current enrollment, review support for students with the lowest starting scores, and coordinate academic and attendance support where needs overlap.
+
+**My role:** Set the analytical direction, selected the findings and recommendations, and reviewed the analysis and interpretation. The project documents the AI assistance used.
+
+`Python` · `pandas` · `Clustered Regression` · `Education Analytics`
+
+[Live Dashboard](https://ksitcode00.github.io/elementary-school-progress-analysis/) · [Project Overview](https://github.com/ksitcode00/elementary-school-progress-analysis) · [Analysis Notebook](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.ipynb) · [Notebook PDF](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.pdf) · [PowerPoint Briefing](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/briefing/KaWaiSit_Level_Director_Briefing.pptx) · [Methodology](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/docs/methodology.md)
+
+[![2025–26 fall-to-spring results: 90.5% in reading and 93.0% in math gained points among students below Benchmark at both tests](assets/elementary-school-progress-overview.png)](https://github.com/ksitcode00/elementary-school-progress-analysis#key-findings)
 
 ## Selected Research & Publications
 
