@@ -136,17 +136,20 @@ Selected aggregate estimates from the final manuscript. [Phase comparisons, anal
 
 ### 06 — [Elementary School Progress & Attendance](https://github.com/ksitcode00/elementary-school-progress-analysis)
 
-**Context:** Education analytics case study using synthetic student information system data from four elementary schools.
+**Context:** Data Analyst / Data Strategist take-home interview project | Multi-table education analytics (9 synthetic SIS tables, 4 K–5 schools, 4,141 student-year records across 3 academic years)
 
-**Research question:** Where did K–5 students make progress, and which learning and attendance needs should a new school director discuss with principals?
+**Decision problem:** A newly appointed school director overseeing four K–5 schools (`1,401` latest-year students) needed a first-30-day briefing before meeting principals—without being misled by unadjusted school rankings, binary pass/fail cutoffs, or raw attendance correlations.
 
-**Finding:** Among students below Benchmark at both tests in 2025–26, **90.5% in reading** and **93.0% in math** gained score points. **618 students** were below Benchmark at both tests in at least one subject.
+**Analytical results:**
+- **Progress beneath low proficiency:** Although **82.2% (reading)** and **83.1% (math)** of students who started below Benchmark remained below in spring 2025–26, **90.5%** and **93.0%** of students below at both tests actually gained score points, with **618 students (44.1%)** needing sustained support (**254** in both subjects).
+- **Adjusted models overturned surface headlines:** Controlling for fall score, school, grade, and year (`R² = 0.931` / `0.937`, student-clustered SEs) shrank the per-+5 pp absence penalty by **88–93%** (from `-2.72 / -2.74` raw pts to `-0.20 / -0.32` pts) and showed adjusted school contrasts were indistinguishable from zero (`p ≥ 0.23`).
+- **Risk segmentation:** Standardized clustered logistic models isolated starting severity as the dominant persistence driver (**97.0% / 96.7%** for *Well Below* vs. **70.8% / 70.5%** for *Below*; **+26.2 pp gap**).
 
-**Recommendation:** Verify current enrollment, review support for students with the lowest starting scores, and coordinate academic and attendance support where needs overlap.
+**Decision impact & deliverables:** Redirected leadership focus from school-level blame and chronic-absence-only cutoffs to a **3-step action plan** separating **143 high-absence overlap students** (≥10% annual absence) from **475 lower-absence academic-first students**. Delivered a **live 5-view interactive HTML dashboard**, a **10-slide executive deck**, and a **unit-tested Python workflow (47 automated checks)**.
 
-**My role:** Set the analytical direction, selected the findings and recommendations, and reviewed the analysis and interpretation. The project documents the AI assistance used.
+**My role:** Owned end-to-end problem framing, 9-table QC, clustered OLS/logistic modeling, result verification, and leadership recommendations for the take-home interview (AI-assisted implementation documented in the repo).
 
-`Python` · `pandas` · `Clustered Regression` · `Education Analytics`
+`Take-Home Interview` · `Python` · `pandas` · `Clustered Regression` · `Interactive Dashboard` · `Decision Support`
 
 [Live Dashboard](https://ksitcode00.github.io/elementary-school-progress-analysis/) · [Project Overview](https://github.com/ksitcode00/elementary-school-progress-analysis) · [Analysis Notebook](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.ipynb) · [Notebook PDF](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/notebooks/fairmont_school_analysis.pdf) · [PowerPoint Briefing](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/briefing/KaWaiSit_Level_Director_Briefing.pptx) · [Methodology](https://github.com/ksitcode00/elementary-school-progress-analysis/blob/main/docs/methodology.md)
 
