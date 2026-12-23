@@ -32,6 +32,26 @@ My work combines the practical discipline of analytics—defining a decision, va
 
 ## Featured Analytics Projects
 
+### Flagship — [California Healthcare Pulse](https://github.com/ksitcode00/ca-healthcare-pulse)
+
+**Context:** End-to-end California healthcare & policy analytics warehouse | 14 official public datasets (`117,265` records)
+
+**Decision problem:** Raw hospitalization and readmission rankings often penalize safety-net counties and hospitals serving lower-income, higher-burden communities. Where should California target preventable-care investments, and how do payer mix and margins relate to federal readmission penalties?
+
+**What I built:** A reproducible **DuckDB SQL + `dbt-duckdb` star-schema warehouse** integrating CA HCAI (`PQI`, `ED`, `2024 Hospital Financials`, `Provider Supply`), CMS (`FY 2026 HRRP`, `Hospital Info`, `$9.62B MS-DRG`), and CDC PLACES — achieving **100.0% `OSHPD_ID ↔ CCN` HRRP hospital match**, **18/18 SQL QA checks**, and **16/16 passing `dbt` data tests** (catching 6 mid-year 2024 M&A split filings).
+
+**Key findings:** In 2024 (`362` comparable acute hospitals), public payers drove **75.0%** of discharges but **59.2%** of net patient revenue, with half of high-Medi-Cal hospitals operating at a loss. At the hospital level (`997` HRRP measures / `233` matched hospitals), each **+10 pp in a hospital's own Medi-Cal share** raises penalty odds by **1.22× (`p = 0.0004`)**. In San Francisco alone: **UCSF** (`29.7%` Medi-Cal, **`+4.4%`** margin, avg. ERR `0.976`) vs. **Zuckerberg SF General** (`52.4%` Medi-Cal, **`−38.6%`** margin, avg. ERR `1.108`).
+
+**My role:** Architected ingestion, DuckDB SQL marts, `dbt-duckdb` tests, Empirical Bayes funnel-plot shrinkage, 2016–2024 longitudinal Mixed-Effects/DiD models, Net-ROI policy simulator, interactive SQL query explorer, 2-page LaTeX Policy Brief PDF, and bilingual (`EN | 中文`) GitHub Pages dashboard.
+
+`DuckDB SQL` · `dbt-duckdb` · `Python` · `Biostatistics` · `Empirical Bayes` · `Tableau-Ready Exports` · `LaTeX`
+
+[Live Dashboard](https://ksitcode00.github.io/ca-healthcare-pulse/) · [2-Page Policy Brief (PDF)](https://ksitcode00.github.io/ca-healthcare-pulse/CA_Healthcare_Policy_Brief.pdf) · [GitHub & SQL](https://github.com/ksitcode00/ca-healthcare-pulse) · [Methodology](https://github.com/ksitcode00/ca-healthcare-pulse/blob/main/docs_meta/methodology.md)
+
+![California Healthcare Pulse live interactive bilingual dashboard](assets/ca-healthcare-pulse.png)
+
+---
+
 ### 01 — [Air Pollution Research Project](https://github.com/ksitcode00/household-air-pollution-analysis)
 
 **Context:** UC San Diego environmental-health research | 180 households enrolled; 179 in revised adjusted models
