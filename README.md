@@ -44,9 +44,9 @@ My work combines the practical discipline of analytics—defining a decision, va
 
 **My role:** Architected ingestion, DuckDB SQL marts, `dbt-duckdb` tests, Empirical Bayes funnel-plot shrinkage, 2016–2024 longitudinal Mixed-Effects/DiD models, Net-ROI policy simulator, interactive SQL query explorer, 2-page LaTeX Policy Brief PDF, and bilingual (`EN | 中文`) GitHub Pages dashboard.
 
-`DuckDB SQL` · `dbt-duckdb` · `Python` · `Biostatistics` · `Empirical Bayes` · `Tableau-Ready Exports` · `LaTeX`
+`DuckDB SQL` · `dbt-duckdb` · `Python` · `Biostatistics` · `Empirical Bayes` · `Tableau Public` · `LaTeX`
 
-[Live Dashboard](https://ksitcode00.github.io/ca-healthcare-pulse/) · [2-Page Policy Brief (PDF)](https://ksitcode00.github.io/ca-healthcare-pulse/CA_Healthcare_Policy_Brief.pdf) · [GitHub & SQL](https://github.com/ksitcode00/ca-healthcare-pulse) · [Methodology](https://github.com/ksitcode00/ca-healthcare-pulse/blob/main/docs_meta/methodology.md)
+[Live Dashboard](https://ksitcode00.github.io/ca-healthcare-pulse/) · [Tableau Public](https://public.tableau.com/app/profile/ka.wai.sit/viz/CaliforniaHealthcarePulse/CaliforniaHealthcarePulse) · [Live dbt Lineage](https://ksitcode00.github.io/ca-healthcare-pulse/dbt-docs/) · [2-Page Policy Brief (PDF)](https://ksitcode00.github.io/ca-healthcare-pulse/CA_Healthcare_Policy_Brief.pdf) · [GitHub & SQL](https://github.com/ksitcode00/ca-healthcare-pulse) · [Methodology](https://github.com/ksitcode00/ca-healthcare-pulse/blob/main/docs_meta/methodology.md)
 
 ![California Healthcare Pulse live interactive bilingual dashboard](assets/ca-healthcare-pulse.png)
 
